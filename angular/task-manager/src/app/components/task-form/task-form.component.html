@@ -1,0 +1,15 @@
+<mat-card>
+  <mat-form-field style="width:100%">
+    <mat-label>Title</mat-label>
+    <input matInput [(ngModel)]="title" />
+  </mat-form-field>
+
+  <mat-form-field style="width:100%">
+    <mat-label>Description</mat-label>
+    <input matInput [(ngModel)]="description" />
+  </mat-form-field>
+
+  <button mat-raised-button color="primary" (click)="submit()">
+    Add Task
+  </button>
+</mat-card>

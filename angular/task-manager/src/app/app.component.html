@@ -1,0 +1,16 @@
+<div style="max-width: 500px; margin: auto;">
+  <h2 style="text-align: center;">Task Manager</h2>
+
+  <app-task-form (add)="addTask($event)"></app-task-form>
+
+  <app-task-filter
+    [filter]="filter"
+    (filterChange)="filter = $event">
+  </app-task-filter>
+
+  <app-task-list
+    [tasks]="filteredTasks"
+    (delete)="deleteTask($event)"
+    (toggle)="toggleTask($event)">
+  </app-task-list>
+</div>
